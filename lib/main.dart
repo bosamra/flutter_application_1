@@ -38,10 +38,57 @@ class ProfileScreen extends StatelessWidget {
       body: Column(
         children: [
           const SizedBox(height: 54),
-          const CircleAvatar(
-            radius: 50,
-            backgroundColor: darkGreen,
-            child: Icon(Icons.person, size: 50, color: Colors.white),
+          Stack(
+            alignment: Alignment.center,
+            clipBehavior: Clip.none,
+            children: [
+              Container(
+                width: 120,
+                height: 120,
+                decoration: const BoxDecoration(
+                  color: Color(0xFF5B8DEF),
+                  shape: BoxShape.circle,
+                ),
+              ),
+              Container(
+                width: 108,
+                height: 108,
+                decoration: const BoxDecoration(
+                  color: Color(0xFFF4C95D),
+                  shape: BoxShape.circle,
+                ),
+              ),
+              Container(
+                width: 98,
+                height: 98,
+                decoration: const BoxDecoration(
+                  color: Color(0xFF9ADBC7),
+                  shape: BoxShape.circle,
+                ),
+              ),
+              const CircleAvatar(
+                radius: 44,
+                backgroundColor: darkGreen,
+                child: Icon(Icons.person, size: 50, color: Colors.white),
+              ),
+              Positioned(
+                right: -2,
+                bottom: 2,
+                child: Container(
+                  width: 28,
+                  height: 28,
+                  decoration: const BoxDecoration(
+                    color: darkGreen,
+                    shape: BoxShape.circle,
+                  ),
+                  child: const Icon(
+                    Icons.camera_alt_outlined,
+                    size: 16,
+                    color: Colors.white,
+                  ),
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 6),
           const Text(
